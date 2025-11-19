@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app>
+
+    <servlet>
+        <servlet-name>AddBucket</servlet-name>
+        <servlet-class>com.travel.AddBucketServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddBucket</servlet-name>
+        <url-pattern>/addBucket</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ViewBuckets</servlet-name>
+        <servlet-class>com.travel.ViewBucketsServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewBuckets</servlet-name>
+        <url-pattern>/viewBuckets</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>EditBucket</servlet-name>
+        <servlet-class>com.travel.EditBucketServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EditBucket</servlet-name>
+        <url-pattern>/editBucket</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UpdateBucket</servlet-name>
+        <servlet-class>com.travel.UpdateBucketServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateBucket</servlet-name>
+        <url-pattern>/updateBucket</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>DeleteBucket</servlet-name>
+        <servlet-class>com.travel.DeleteBucketServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteBucket</servlet-name>
+        <url-pattern>/deleteBucket</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- ⭐ LOGIN SERVLET ADDED HERE ⭐ -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.travel.LoginServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/LoginServlet</url-pattern>
+    </servlet-mapping>
+
+</web-app>
